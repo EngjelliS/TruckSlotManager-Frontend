@@ -118,7 +118,7 @@ if (submitBtn) {
     bookings.push(booking);
     localStorage.setItem("bookings", JSON.stringify(bookings));
 
-    window.location.href = "SlotPage.html";
+    window.location.href = "index.html";
   });
 }
 
