@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reservierung - LKW Slot Manager</title>
+    <link rel="stylesheet" href="Design.css" />
+  </head>
+  <body>
+    <h1>🚚 LKW Slot Manager</h1>
+
+    <div class="container">
+      <h2>Reservierungsformular</h2>
+
+      <form id="loginForm">
+        <label for="vorname">Vorname:</label>
+        <input type="text" id="vorname" placeholder="Ihr Vorname" required />
+
+        <label for="nachname">Nachname:</label>
+        <input type="text" id="nachname" placeholder="Ihr Nachname" required />
+
+        <label for="kennzeichen">KFZ Kennzeichen:</label>
+        <input type="text" id="kennzeichen" placeholder="z.B. 12345" required />
+
+        <button id="submitBtn" type="submit">✓ Platz reservieren</button>
+
+      </form>
+    </div>
+
+    <div class="nav-links">
+      <a href="SlotPage.html" class="nav-button">← Zurück zur Slot-Auswahl</a>
+      <a href="TableView.html" class="nav-button small-btn">📋 Buchungsübersicht</a>
+    </div>
+
+    <script src="FastLineFunction.js"></script>
+  </body>
+</html>
